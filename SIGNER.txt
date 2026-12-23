@@ -1,0 +1,1 @@
+APK signer certificate SHA-256: acb256ffb0b0921a6c9c586a290cb7a2577aa1424141f227503064660e5a2d97
