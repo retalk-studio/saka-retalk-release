@@ -1,10 +1,21 @@
-# saka:retalk 1.0.0-beta.1
+# saka:retalk
 
 Android 8.0 以降向けの、端末内のトーク履歴を読む個人用ビューアです。過去のメッセージを当時の時刻に通知したり、手元の音声や動画で着信を再現したりできます。相手からの新着や実際の通話ではありません。
 
 ## ダウンロード
 
-[初回ベータ版を開く](https://github.com/retalk-studio/saka-retalk-release/releases/tag/v1.0.0-beta.1) → Assets → **saka-retalk-1.0.0-beta.1.apk** を選択してください。履歴データは付属しません。インストール前に[利用条件](TERMS.md)と[ファイルの確認方法](SECURITY.md)をご確認ください。
+**最新版（プレリリース）：v1.0.0-beta.2**
+
+[最新版のリリースを開く](https://github.com/retalk-studio/saka-retalk-release/releases/tag/v1.0.0-beta.2) → Assets → **[saka-retalk-1.0.0-beta.2.apk](https://github.com/retalk-studio/saka-retalk-release/releases/download/v1.0.0-beta.2/saka-retalk-1.0.0-beta.2.apk)** を選択してください。履歴データは付属しません。インストール前に[利用条件](https://github.com/retalk-studio/saka-retalk-release/releases/download/v1.0.0-beta.2/TERMS.md)と[ファイルの確認方法](https://github.com/retalk-studio/saka-retalk-release/releases/download/v1.0.0-beta.2/SECURITY.md)をご確認ください。
+
+初回ベータ版から更新する際は、旧版を削除せずにAPKを上書きインストールしてください。署名が一致しない場合は更新を中止してください。
+
+版ごとの配布ファイル確認情報：
+
+- v1.0.0-beta.2（最新版）：[SHA256SUMS.txt](https://github.com/retalk-studio/saka-retalk-release/releases/download/v1.0.0-beta.2/SHA256SUMS.txt) ・ [SIGNER.txt](https://github.com/retalk-studio/saka-retalk-release/releases/download/v1.0.0-beta.2/SIGNER.txt)
+- [v1.0.0-beta.1（初回ベータ版・旧版）](https://github.com/retalk-studio/saka-retalk-release/releases/tag/v1.0.0-beta.1)：[SHA256SUMS.txt](https://github.com/retalk-studio/saka-retalk-release/releases/download/v1.0.0-beta.1/SHA256SUMS.txt) ・ [SIGNER.txt](https://github.com/retalk-studio/saka-retalk-release/releases/download/v1.0.0-beta.1/SIGNER.txt)
+
+mainブランチにある[SHA256SUMS.txt](SHA256SUMS.txt)は初回ベータ版（v1.0.0-beta.1）の配布時のファイル専用です。更新されたmainのREADMEの照合には使用せず、ダウンロードした版のリリースに添付された確認情報を使用してください。
 
 ## ご利用の前に
 
